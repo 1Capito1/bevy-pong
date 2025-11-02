@@ -5,7 +5,7 @@ edition = "2024"
 
 [dependencies]
 bevy = { version = "0.17.2", features = ["dynamic_linking"] }
-avian2d = "*"
+avian2d = { version = "*", features = ["debug-plugin"] }
 
 [profile.dev]
 opt-level = 1
